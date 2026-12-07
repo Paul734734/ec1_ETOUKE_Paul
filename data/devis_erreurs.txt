@@ -1,0 +1,16 @@
+# Devis volontairement faux : chaque ligne fautive doit etre signalee (sans arreter la lecture)
+FOURNITURE;Cable orphelin;ml;10;100
+CLIENT;Client Test (fictif)
+SECTION;Fournitures
+FOURNITURE;Prise;U;abc;1500
+FOURNITURE;Interrupteur;U;12abc;1500
+FOURNITURE;Disjoncteur;U;-2;4500
+FOURNITURE;Cable;ml;10;0
+FOURNITURE;Lampe;PIECE;3;2000
+FOURNITURE;Lampe;U;3
+MAINOEUVRE;Pose;5;0;10000
+REMISE;150
+REMISE;12000
+TVA;PEUT-ETRE
+PEINTURE;mur;1
+FOURNITURE;Cable valide;ml;10;350

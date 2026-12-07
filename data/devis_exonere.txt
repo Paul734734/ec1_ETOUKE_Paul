@@ -1,0 +1,7 @@
+# Devis exonere de TVA, remise 2,5 %, une section
+CLIENT;Association Les Amis du Quartier (fictive)
+SECTION;Prestations
+MAINOEUVRE;Formation des benevoles;3;2;15000
+FOURNITURE;Support de cours;U;40;1250
+REMISE;250
+TVA;NON

@@ -1,0 +1,13 @@
+# Devis de reference CT-01 : installation electrique d'un batiment (client fictif)
+CLIENT;Societe Exemple SARL (fictive)
+SECTION;Fournitures
+FOURNITURE;Disjoncteur DPN 16A;U;13;4500
+FOURNITURE;Cable TH 2,5 mm2;RQ;9;25000
+FOURNITURE;Interrupteur va-et-vient;U;23;1500
+FOURNITURE;Prise de courant 2P+T;U;28;1500
+FOURNITURE;Piquet de terre 2 m;U;4;20000
+SECTION;Main-d'oeuvre
+MAINOEUVRE;Saignees et passage des gaines;5;3;10000
+MAINOEUVRE;Pose appareillages et cablage;7;2;12500
+REMISE;200
+TVA;OUI

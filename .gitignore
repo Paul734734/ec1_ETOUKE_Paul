@@ -1,0 +1,4 @@
+bin/
+devis
+*.o
+*.out.tmp

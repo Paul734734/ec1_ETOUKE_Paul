@@ -1,0 +1,11 @@
+ligne 2 : ligne hors section
+ligne 5 : entier invalide : 'abc'
+ligne 6 : entier invalide : '12abc'
+ligne 7 : quantite invalide
+ligne 8 : prix unitaire invalide
+ligne 9 : unite inconnue : PIECE
+ligne 10 : nombre de champs incorrect (attendu 5)
+ligne 11 : nombre de personnes invalide
+ligne 13 : remise invalide
+ligne 14 : valeur TVA invalide (OUI ou NON)
+ligne 15 : mot-cle inconnu : PEINTURE
